@@ -1,0 +1,1 @@
+This project is the final project for the beginner html course on The Odin Project. I look forward to completing it and improving my skills!
